@@ -12,6 +12,7 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap');
 * { font-family: 'Manrope', sans-serif !important; }
+[data-testid='stIconMaterial'], .material-symbols-rounded, .material-icons { font-family: 'Material Symbols Rounded' !important; }
 .stApp { background: #070b1d; }
 .block-container { max-width: 1450px; padding-top: 1.2rem; }
 header[data-testid='stHeader'] { background: transparent !important; }
@@ -172,7 +173,6 @@ if st.session_state.page == 1:
                     st.error("Please tick Officer Approve.")
                 else:
                     st.error("Username or password wrong.")
-            st.caption("Demo login: officer / netra123")
     st.stop()
 
 # Page 3: Analytics, database and security
